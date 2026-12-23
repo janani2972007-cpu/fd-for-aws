@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress | Food Delivery</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍔 FoodExpress</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#menu">Menu</a>
+        <a href="#tracking">Track Order</a>
+    </nav>
+
+    <button onclick="viewCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <h1>Delicious Food Delivered To Your Door</h1>
+    <p>Order your favourite food with smart ML delivery prediction.</p>
+    <a href="#restaurants">
+        <button>Order Now</button>
+    </a>
+</section>
+
+<section id="restaurants">
+    <h2>Popular Restaurants</h2>
+
+    <div class="restaurant-container">
+
+        <div class="restaurant">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500">
+            <h3>A2B Restaurant</h3>
+            <p>⭐ 4.5 | South Indian</p>
+            <button onclick="loadFoods(1)">View Menu</button>
+        </div>
+
+        <div class="restaurant">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+            <h3>Dominos Pizza</h3>
+            <p>⭐ 4.2 | Pizza</p>
+            <button onclick="loadFoods(3)">View Menu</button>
+        </div>
+
+        <div class="restaurant">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500">
+            <h3>Burger King</h3>
+            <p>⭐ 4.4 | Burgers</p>
+            <button onclick="loadFoods(4)">View Menu</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="menu">
+    <h2>Food Menu</h2>
+    <div id="food-container" class="food-container">
+        <p>Select a restaurant to view foods.</p>
+    </div>
+</section>
+
+<section class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<section id="tracking">
+    <h2>Smart Order Tracking</h2>
+
+    <input type="number" id="order-id"
+           placeholder="Enter Order ID">
+
+    <button onclick="trackOrder()">Track Order</button>
+
+    <div id="tracking-result"></div>
+</section>
+
+<footer>
+    <p>© 2026 FoodExpress | Powered by Machine Learning</p>
+</footer>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
